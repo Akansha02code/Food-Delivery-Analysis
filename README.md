@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73182"}
+
 # 🍔 Food Delivery Analytics Dashboard | Power BI
 
 ## 📌 Project Overview
@@ -91,10 +91,7 @@ These filters enable multi-dimensional analysis of food delivery performance.
 6. Business Insights & Decision Making
 
 ## 📸 Dashboard Preview
-
-Add your Power BI dashboard screenshot here.
-
-`![Food Delivery Analytics Dashboard](Screenshots/dashboard.png)`
+<img width="1311" height="727" alt="image" src="https://github.com/user-attachments/assets/7d54fb25-a096-4dd0-baa8-d1e140e9ac91" />
 
 ## 🚀 How to Explore the Project
 
@@ -102,12 +99,6 @@ Add your Power BI dashboard screenshot here.
 2. Install Microsoft Power BI Desktop.
 3. Open the `.pbix` file.
 4. Explore the interactive dashboard using the available filters and visualizations.
-
-## 👩‍💻 Team Members
-
-- Akansha Sahoo
-- Pranjali Thosar
-- Durgesh Ojha
 
 ## 🏁 Conclusion
 
